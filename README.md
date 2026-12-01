@@ -1,50 +1,29 @@
-# BAZAR JS
-# Web E-commerce
+# Tienda React 🛍️
 
-***
+E-commerce funcional desarrollado como proyecto final del curso de React JS en Coderhouse.
 
-Proyecto realizado en el marco del curso de React JS dictado por CoderHouse.
+## ¿Qué hace?
 
-Se trata de un e-commerce para la venta de artículos de bazar.
+- Catálogo de productos con filtrado por categoría
+- Carrito de compras con manejo de cantidades
+- Flujo completo de checkout
+- Integración con Firebase para persistencia de órdenes
 
-Contiene:
+## Stack
 
-- catálogo de productos en lista con detalles y precios
-- filtros por categoría del catálogo de productos
-- vista en detalle de cada producto y posibilidad de agregar la cantidad deseada del mismo al carrito
-- carrito de compras con posibilidad de eliminar productos o vaciarlo completamente
-- checkout del carrito de compras, con obtención de datos del usuario, es decir, del comprador
-- obtención de ID de la compra, coincidente con el id guardado en firestore.
+- **React JS**
+- **JavaScript (ES6+)**
+- **React Router**
+- **Firebase / Firestore**
+- **CSS**
 
-Se utilizó create react app para crear la aplicación.
+## Correr localmente
 
-## Techs y librerías
-
-[React-router-dom](https://reactrouter.com)
-
-[Firebase](https://firebase.google.com)
-
-[Daisy UI](https://daisyui.com)
-
-[SweetAlert2](https://sweetalert2.github.io)
-
-## Instalación
-
-1 - Forkear y clonar este repositorio.
-
-2 - Desde el editor de código ingresar los siguientes comandos en la terminal integrada.
-```
+```bash
 npm install
-```
-
-3 - Esperar a que finalice la instalación, y luego ingresar:
-```
 npm start
 ```
 
-4 - El proyecto se ejecutará en http://localhost:3000
+## Lo que aprendí
 
-## Autor
-
-Renzo Curto
-2022
+Manejo de estado global con Context API, routing con React Router, y conexión a base de datos en tiempo real con Firestore.
